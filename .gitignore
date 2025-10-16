@@ -1,0 +1,14 @@
+*.pyc
+*.so
+*.ipynb_checkpoints
+*~
+*.swp
+*.mat
+*.swo
+*.c
+*egg-info*
+dist
+build/
+.DS_Store
+*.npy
+*.npz
