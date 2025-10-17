@@ -2,6 +2,8 @@
 
 This repository is for an introduction to RSE
 
+Refer to examples folder. 
+
 
 ## Installation
 
